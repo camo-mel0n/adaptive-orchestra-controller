@@ -30,5 +30,3 @@ The current repository is a research scaffold. Existing local implementation and
 - [ACCompanion paper](https://ijcai.org/proceedings/2023/641)
 - [ACCompanion source](https://github.com/CPJKU/accompanion)
 - [Matchmaker source](https://github.com/CPJKU/matchmaker)
-
-Keep upstream licenses and attribution intact when importing third-party code. Do not commit credentials, private participant data or recordings without permission.
